@@ -1,0 +1,13 @@
+
+
+public class Sum {
+
+	public static main void(String [] args) {
+		Sum sum = new Sum();
+		sum.sumOfNum(4, 6);
+  	}
+
+   public int sumOfNum(int a, int b) {
+	return a + b;
+    }
+}

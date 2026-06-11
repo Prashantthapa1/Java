@@ -1,0 +1,25 @@
+public class Sp{
+	public static void main(String[] args){
+
+	float MP = 120.5f;
+	char cat = 'B';
+	float sp = 100.5f;
+
+	Switch(cat){
+		case "A":
+		  sp = mp - (60 / 100);
+		  break;
+		case "B":
+		  sp = mp - (50 / 100);
+		  break;
+		case "C":
+		  sp = mp - (40 / 100);
+		  break;
+		case "D":
+		  sp = mp - (30 / 100);
+		  break;
+
+	}
+
+	}
+}
